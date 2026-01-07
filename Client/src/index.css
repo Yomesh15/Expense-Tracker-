@@ -1,0 +1,436 @@
+/* =========================
+   GLOBAL
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 83.5vh;
+  color: #eaeaea;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #111827;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.register-btn {
+  margin-left: 15px;
+  background: #2563eb;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.logout-btn {
+  background: #dc2626;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #b91c1c;
+}
+
+
+
+/* =========================
+   LAYOUT
+========================= */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   SUMMARY CARD
+========================= */
+.summary {
+  background: linear-gradient(135deg, #22c1c3, #2ecc71);
+  color: #0f172a;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.35);
+}
+
+.summary h3 {
+  margin: 0;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.summary h1 {
+  margin-top: 10px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  padding: 22px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-weight: 500;
+}
+
+/* =========================
+   FORM
+========================= */
+.card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 14px;
+}
+
+.card input::placeholder {
+  color: #b6c2cc;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.card button {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #22c1c3, #2ecc71);
+  font-weight: 600;
+  color: #0f172a;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================
+   EXPENSE LIST
+========================= */
+.expense {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 15px;
+  align-items: center;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.expense span {
+  margin-left: 15px;
+  font-size: 16px;
+}
+
+.removeexpense {
+  margin-bottom: 16px;
+}
+
+.expense span:last-child {
+  font-weight: 600;
+}
+
+/* =========================
+   DELETE BUTTON
+========================= */
+.expense button {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #ff6b6b;
+}
+
+.expense button:hover {
+  color: #ff3b3b;
+}
+
+/* =========================
+   AUTH PAGES
+========================= */
+/* =========================
+   AUTH CONTAINER
+========================= */
+.auth {
+  width: 100%;
+  max-width: 440px;
+  margin: 120px auto;
+  position: relative;
+  top: 44px;
+  padding: 32px 28px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* =========================
+   TITLE
+========================= */
+.auth h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.auth input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 14px;
+}
+
+.auth input::placeholder {
+  color: #cbd5e1;
+}
+
+.auth input:focus {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 0 2px rgba(34, 193, 195, 0.35);
+}
+
+/* =========================
+   BUTTON
+========================= */
+.auth button {
+  margin-top: 8px;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, #22c1c3, #2ecc71);
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   LOGIN / REGISTER LINK
+========================= */
+.auth span {
+  margin-top: 8px;
+  font-size: 14px;
+  text-align: center;
+  color: #cbd5e1;
+}
+
+.auth span a {
+  margin-left: 4px;
+  color: #22c1c3;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.auth span a:hover {
+  color: #2ecc71;
+  text-decoration: underline;
+}
+
+.ca {
+  margin-left: 109px;
+  cursor: pointer;
+}
+
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 480px) {
+  .auth {
+    margin: 80px 16px;
+    padding: 26px 22px;
+  }
+
+  .auth h2 {
+    font-size: 22px;
+  }
+
+  .auth input,
+  .auth button {
+    padding: 13px;
+    font-size: 14px;
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  body{
+    min-height: 614px;
+    overflow-x: hidden;
+  }
+  *{
+    overflow-x: hidden;
+    box-shadow: none;
+  }
+  *:hover{
+    box-shadow: none;
+  }
+  .expense{
+    display: flex;
+    width: 290px;
+    position: relative;
+    left: -13px;
+    box-shadow: none;
+    justify-content: space-around;
+  }
+  .summary{
+    box-shadow: none;
+  }
+  .add{
+    box-shadow: none;
+  }
+  .auth{
+    position: relative;
+    left: 10px;
+    width: 300px;
+    box-shadow: none;
+    border: 1px solid rgb(27, 40, 92);
+    top: 50px;
+  }
+  .card button:hover{
+    box-shadow: none;
+  }
+  .card{
+    border: 1px solid rgb(24, 29, 50);
+    box-shadow: none;
+  }
+  .navbar{
+    background-color: rgb(192, 189, 189);
+    min-height: 114px;
+  }
+  .logout-btn{
+    position: relative;
+    /* left: 50px; */
+  }
+  .summary h1 {
+    font-size: 28px;
+  }
+
+  .expense {
+    grid-template-columns: 1fr auto;
+  }
+  .footer{
+    /* border: 1px solid rgb(27, 40, 92); */
+    box-shadow: none;
+  }
+}
+
+
+
+.footer {
+  background: linear-gradient(135deg, #0f2027, #203a43, #23414d);
+  color: #9ca3af;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+.footer-top {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.footer-top h3 {
+  color: white;
+  margin-bottom: 6px;
+}
+
+.footer-top p {
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 12px;
+  border-top: 1px solid #1f2937;
+  padding-top: 15px;
+}
